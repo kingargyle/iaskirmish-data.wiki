@@ -1,6 +1,8 @@
 Sample JSON format for specifying an inter change able format for Imperial Assault Skirmish Armies.
 The idea is based on the XWIng XWS Specification which allows various tools and list builders to
 exchange data.   This is a work in progress and is open for input on the data structure and format.
+
+An interactive online version of the sample data can be found here: http://jsoneditoronline.org/?id=40487554162b23e61428ae525d27b906
 <pre>
 {
   "army": {
