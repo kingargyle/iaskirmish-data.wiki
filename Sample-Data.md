@@ -3,42 +3,60 @@ The idea is based on the XWIng XWS Specification which allows various tools and 
 exchange data.   This is a work in progress and is open for input on the data structure and format.
 
     {
-      "deployments" :  {
+      "army" :  {
+            "name" : "Test Army",
 	    "deployment" : {
 	    	"iaspecName": "generalweiss"
 		"faction" : "imperial | mercenary | rebel | neutral",
-		"type" : "upgrade | attachment | deployment",
+                "elite" : 0,                
+		"type" : "upgrade | attachment | deployment | companion",
 		"unique" : 1,
 		"name" : "General Weiss",
-		"subtitle" 
+		"subtitle": "Bad Ass Mother!", 
 		"deploymentCost" : 18,
 		"reenforcementCost" : 0,
+                "unitsInGroup" : 1,
 		"restrictions" : [ "vehichle", "leader", "creature", "heavy"],
 		"health" : 15,
 		"speed" : 15,
+                "shapeshifterForm" : "valid shap shifter forms",
+                "defaultShapeShifterForm": "normal | .. ",
 		"defense" : ["white", "black"],
 		"attack" : {
-			"type" : "melee | range",
+			"type" : "melee | range | none",
 			"dice" " ["red" , "green", "blue", "yellow", "any"],
 		},
 		"abilities" : {
 			"ability" : {
-				"type" : "massive"
+                                "group" : {
+				   "type" : "massive"
+                                 },
 			},
 			"ability" : {
-				"type" : "double surge"
-				"affect" : "blast",
-				"affectAmount": 3,
+                                "group" : {
+ 				    "type" : "double surge"
+				    "affect" : "blast",
+				    "affectAmount": 3,
+                                },
 			},
 			"ability" : {
-				"type" : "surge"
-				"affect" : "pierce",
-				"affectAmount": 2,
+                                "group" : {
+ 				   "type" : "surge"
+				   "affect" : "pierce",
+				   "affectAmount": 2,
+                                },
 			},
 			"ability" : {
-				"type" : "surge"
-				"affect" : "pierce",
-				"affectAmount": 2,
+                                "group" : {
+ 				   "type" : "surge"
+				   "affect" : "pierce",
+				   "affectAmount": 2,
+                                },
+                                "group" : {
+ 				   "type" : "power"
+				   "affect" : "damage",
+				   "affectAmount": 1,
+                                }
 			}
 		}
 	} 
@@ -60,7 +78,7 @@ exchange data.   This is a work in progress and is open for input on the data st
 		"type" : "any",
 		"name" : "name",
 		"cost" : 3,
-		"limit" : 2,
+		"limit" : 1,
 	    }
 	    "card" : {
 		"type" : "any",
