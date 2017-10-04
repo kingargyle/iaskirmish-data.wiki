@@ -54,6 +54,55 @@ Taking a page from the XWS Specification, each of the deployment cards will have
 
 ## Mercenary
 
+|Card Name   | Canonical Name  |
+|------------|-----------------|
+| Boba Fett  | bobafett  |
+| IG-88  | ig88  |
+| Bossk  |  bossk |
+| Shyla Varad  | shylavarad  |
+| Dengar | dengar |
+| Onar Koma | onarkoma |
+| Jabba the Hutt | jabbathehutt |
+| Vinto Hreeda | vintohreeda |
+| Greedo | greedo |
+| First Strike | firststrike |
+| Punishing Strike | punishingstrike |
+| Under Duress | underduress |
+| Devious Scheme | deviousscheme |
+| Temporary Alliance | temporaryalliancescum |
+| Explosive Armaments | explosivearmaments |
+| Beast Tamer | beasttamer |
+| Headhunter | headhunter |
+| Prey on the Weak | preyontheweak |
+| Indentured Jester | indenturedjester |
+| Focused on the Kill | focusedonthekill |
+| Elite HK Assassin Droid | elitehkassassindroid |
+| Elite Trandoshan Hunter | elitetrandoshanhunter |
+| Rancor | rancor |
+| Bantha Rider | bantharider |
+| Elite Wing Guard | elitewingguard |
+| Elite Wampa | elitewampa |
+| Elite Gamorrean Guard | elitegmorreanguard |
+| Elite Tusken Raider | elitetuskenraider |
+| Elite Weequay Pirate | eliteweequaypirate |
+| Elite Nexu | elitenexu |
+| Elite Hired Gun | elitehiredgun |
+| Elite Ugnaught Tinkerer | eliteugnaughttinkerer |
+| Elite Jawa Scavenger | elitejawascavenger |
+| HK Assassin Droid | hkassassindroid |
+| Trandoshan Hunter | trandoshanhunter |
+| Wing Guard | wingguard |
+| Gamorrean Guard | gamorreanguard |
+| Tusken Raider | tuskenraider |
+| Wampa | wampa |
+| Weequay Pirate | weequaypirate |
+| Nexu | nexu |
+| Hired Gun | hiredgun |
+| Ugnaught Tinkerer | ugnaughttinkerer |
+| Jawa Scavenger | jawascavenger |
+| Last Resort | lastresort |
+
+
 ## Imperial
 
 ## Neutral
