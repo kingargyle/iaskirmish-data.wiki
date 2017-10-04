@@ -143,3 +143,15 @@ Taking a page from the XWS Specification, each of the deployment cards will have
 | Vader's Finest | vadersfinest |
 
 ## Neutral
+
+|Card Name   | Canonical Name  |
+|------------|-----------------|
+| Unshakeable   | unshakeable  |
+| Channel the Force  | channeltheforce  |
+| Motivation | motivation |
+| Trusted Ally | trustedally |
+| Scavanged Weaponry | scavangedweaponry |
+| Feeding Frenzy | feedingfrenzy |
+| Targeting Computer | targetingcomputer |
+| Survivalist | survivalist |
+
