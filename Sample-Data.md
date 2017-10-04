@@ -99,6 +99,7 @@ An interactive online version of the sample data can be found here: http://jsone
     {
       "card": {
         "type": "any",
+        "iaspecName": "canonicalname",
         "name": "name",
         "cost": 3,
         "limit": 2
