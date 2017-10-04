@@ -102,7 +102,44 @@ Taking a page from the XWS Specification, each of the deployment cards will have
 | Jawa Scavenger | jawascavenger |
 | Last Resort | lastresort |
 
-
 ## Imperial
+|Card Name   | Canonical Name  |
+|------------|-----------------|
+| Darth Vader  | darthvader  |
+| General Weiss  | generalweiss  |
+| Royal Guard Champion | royalguardchampion |
+| Kayn Somos | kaynsomos |
+| The Grand Inquisitor | thegrandinquisitor |
+| General Sorin | generalsorin |
+| Captain Terro | captainterro |
+| Agent Blaise | agentblaise |
+| BT-1 | bt1 |
+| 0-0-0 | 000 |
+| The General's Rank | thegeneralsrank |
+| Temporary Alliance | temporaryallianceempire |
+| Rule by Fear | rulebyfear |
+| Zillo Technique | zillotechnique |
+| Advanced Com Systems | advancedcomsystems |
+| AT-ST | atst |
+| Elite Royal Guard | eliteroyalguard |
+| Elite Snowtrooper | elitesnowtrooper |
+| Elite E-Web Engineer | eliteewebengineer |
+| Elite Heavy Stormtrooper | eliteheavystomtrooper |
+| Elite ISB Infiltrator | eliteisbinfiltrator |
+| Elite Jet Trooper | elitejettrooper |
+| Elite Imperial Officer | eliteimperialofficer |
+| Elite Probe Droid | eliteprobedroid |
+| Dewback Rider | dewbackrider |
+| Cross Training | crosstraining |
+| Royal Guard | royalguard |
+| Snowtrooper | snowtrooper |
+| E-Web Engineer | ewebengineer |
+| Stormtrooper | stormtrooper |
+| Heavy Stormtrooper | heavystormtrooper |
+| ISB Infiltrator | isbinfiltrator |
+| Jet Trooper | jettrooper |
+| Probe Droid | probedroid |
+| Imperial Officer | imperialofficer |
+| Vader's Finest | vadersfinest |
 
 ## Neutral
