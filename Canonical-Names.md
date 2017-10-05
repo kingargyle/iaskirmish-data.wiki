@@ -155,3 +155,87 @@ Taking a page from the XWS Specification, each of the deployment cards will have
 | Targeting Computer | targetingcomputer |
 | Survivalist | survivalist |
 
+# Command Cards
+
+This section covers the command cards and their canonical name that should be used when exporting to the IA Spec.
+
+|Card Name   | Canonical Name  |
+|------------|-----------------|
+| Celebration | celebration  |
+| Sit Tight | sittight |
+| Take Initiative | takeinitative |
+| Ferocity | ferocity |
+| Covering Fire | coveringfire |
+| Deadeye | deadeye |
+| Element of Surprise | elementofsurprise |
+| Expose Weakness | exposeweakness |
+| Fleet Footed | fleetfooted |
+| Planning | planning |
+| Rally | rally |
+| Recovery | recovery |
+| Take Cover | takecover |
+| To the Limit | tothelimit |
+| Urgency | urgency |
+| Pummel | pummel |
+| Marksman | marksman |
+| Hunter Protocol | hunterprotocol |
+| Guardian Stance | guardianstance |
+| Maximum Firepower | maximumfirepower |
+| Price on Their Heads | priceontheirheads |
+| Sarlacc Sweep | sarlacsweep |
+| Furious Charge | furiouscharge |
+| Take it Down | takeitdown |
+| One in a Million | oneinamillion |
+| Shadow Ops | shadowops |
+| Deflection | deflection |
+| Telekinetic Throw | telekineticthrow |
+| Knowledge and Defense | knowledgeanddefense |
+| Meditation | meditation |
+| Son of Skywalker | sonofskywalker |
+| Lure of the Dark Side | lureofthedarkside |
+| Regroup | regroup |
+| Close the Gap | closethegap |
+| Lord of the Sith | lordofthesith |
+| Force Lightning | forcelightning |
+| Adrenaline | adrenaline |
+| Roar | roar |
+| Wookie Rage | wookierage |
+| Debts Repaid | debtsrepaid |
+| Inspiring Speech | inspiringspeech |
+| Disable | disable |
+| Slippery Target | slipperytarget |
+| I Make My Own Luck | imakemyownluck |
+| Collect Intel | collectintel |
+| Emergency Aid | emergencyaid |
+| Change of Plans | changeofplans |
+| Lock On | lockon |
+| Hide in Plain Sight | hideinplainsight |
+| Provoke | provoke |
+| Reinforcements | reinforcements |
+| Strength In Numbers | strengthinnumbers |
+| Focus | focus |
+| Grenadier | grenadier |
+| Explosive Weaponry | explosiveweaponry |
+| New Orders | neworders |
+| Heavy Armor | heavyarmor |
+| Overrun | overrun |
+| Endless Reserves | endlessreserves |
+| Counter Attack | counterattack |
+| Repair | repair |
+| Merciless | merciless |
+| Dirty Trick | dirtytrick |
+| Blaze of Glory | blazofglory |
+| Cruel Strike | cruelstrike |
+| Stay Down | staydown |
+| Hidden Trap | hiddentrap |
+| Hard to Hit | hardtohit |
+| Single Purpose | singlepurpose |
+| Devotion | devotion |
+| Etiquette and Protocol | etiquetteandprotocol |
+| Terminal Network | terminalnetwork |
+| Squad Swarm | squadswarm |
+| Rank and File | rankandfile |
+| Rally the Troops | rallythetroops |
+| Jump Jets | jumpjets |
+| Capture the Weary | capturetheweary |
+| Mandalorian Tactics | mandaloriantactics |
