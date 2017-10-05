@@ -313,3 +313,28 @@ This section covers the command cards and their canonical name that should be us
 | Extra Protection | extraprotection |
 | Bladestorm | bladestorm |
 | Draw | draw |
+| Parry | parry |
+| Positioning Advantage | positioningadvantage |
+| Blitz | blitz |
+| Mitigate | mitigate |
+| Call the Vanguard | callthevanguard |
+| Heightened Reflexes | heightenedreflexes |
+| Battlefield Awarness | battlefieldawarness |
+| Feral Swipes | feralswipes |
+| Cavalry Charge | cavalrycharge |
+| Assassinate | assassinate |
+| Blood Feud | bloodfeud |
+| Shoot the Messenger | shootthemessenger |
+| Advanced Warning | advancewarning |
+| Evacuate | evacuate |
+| On a Mission | onamission |
+| Take Position | takeposition |
+| Targeting Network | targetingnetwork |
+| Navigation Upgrade | navigationupgrade |
+| Triangulate |triangulate |
+| Utinni | utinni |
+| Ballistics Matrix | ballisticsmatrix |
+| Brace for Impact | braceforimpact |
+| Eerie Visage | eerievisage |
+| Shared Experience | sharedexperience |
+| Terminal Protocol | terminalprotocol |
