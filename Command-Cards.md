@@ -7,6 +7,7 @@ Very basic sample data can be found at the following link: http://jsoneditoronli
 **commandCards** is the starting section within in the overall army node.  It consists of an array of one or more **card** objects.
 
 * **card** - object describing the command card and who it affects.
+  * iaspecName - the canonical name for the card
   * type - The type of card.  This indicates who can use the card.
     * any - any figure
     * brawler - only brawlers
