@@ -264,3 +264,52 @@ This section covers the command cards and their canonical name that should be us
 | Coordinated Attack | coordinatedattack |
 | Miracle Worker | miracleworker |
 | Master Operative | masteroperative |
+| Behind Enemy Lines | behindenemylines |
+| I Can Feel It | icanfeelit |
+| There is Another | thereisanother |
+| Against the Odds | againsttheodds |
+| Efficient Travel | efficienttravel |
+| Hit and Run | hitandrun |
+| Fuel Upgrade | fuelupgrade |
+| Field Tactician | fieldtactician |
+| Optimal Bombardment | optimalbombardment |
+| Brace Yourself | braceyourself |
+| Dangerous Bargains | dangerousbargains |
+| Payback | payback |
+| Camouflage | camouflage |
+| Force Illusion | forceillusion |
+| Vanish | vanish |
+| Fatal Deception | fataldeception |
+| Stall for Time | stallfortime |
+| Black Market Prices | blackmarketprices |
+| Tough Luck | toughluck |
+| Cheat to Win | cheattowin |
+| Cut Lines | cutlines |
+| Data Theft | datatheft |
+| Strategic Shift | strategicshift |
+| Comm Disruption | commdisruption |
+| Collect Intel | collectintel |
+| Intelligence Leak | intelligenceleak |
+| Espionage Mastery | espionagemastery |
+| Disorient | disorient |
+| Wild Attack | wildattack |
+| Grisly Contest | grislycontest |
+| Trandoshan Terror | trandoshanterror |
+| A Powerful Influence | apowerfulinfluence |
+| I Must Go Alone | imustgoalone |
+| Deadly Precision | deadlyprecision |
+| Force Rush | forcerush |
+| Hunt Them Down | huntthemdown |
+| In the Shadows | intheshadows |
+| Primary Target | primarytarget |
+| Stroke of Genius | strokeofgenius |
+| Stimulants | stimulants |
+| Toxic Dart | toxicdart |
+| Glory of the Kill | gloryofthekill |
+| Pickpocket | Pickpocket |
+| Run for Cover | runforcover |
+| Tools for the Job | toolsforthejob |
+| On the Lam | onthelam |
+| Extra Protection | extraprotection |
+| Bladestorm | bladestorm |
+| Draw | draw |
