@@ -239,3 +239,28 @@ This section covers the command cards and their canonical name that should be us
 | Jump Jets | jumpjets |
 | Capture the Weary | capturetheweary |
 | Mandalorian Tactics | mandaloriantactics |
+| Improvised Weapons | improvisedweapons |
+| Parting Blow | partingblow |
+| Wild Fury | wildfury |
+| Reinforcements | reinforcements |
+| Set for Stun | setforstun |
+| Stealth Tactics | stealthtactics |
+| Of No Importance | ofnoimportance |
+| Slippery Target | slipperytarget |
+| Smuggled Supplies | smuggledsupplies |
+| Self Defense | selfdefense |
+| Smuggler's Tricks | smugglerstricks |
+| Heart of Freedom | heartoffreedom |
+| Opportunistic | opportunistic |
+| Parting Blow | partingblow |
+| Jundland Terror | jundlandterror |
+| Crush | crush |
+| Harsh Environment | harshenvironment |
+| Set a Trap | setatrap |
+| Overcharged Weapons | overchargedweapons |
+| Negation | negation |
+| Survival Instincts | survivalinstincts |
+| Size Advantage | sizeadvantage |
+| Coordinated Attack | coordinatedattack |
+| Miracle Worker | miracleworker |
+| Master Operative | masteroperative |
