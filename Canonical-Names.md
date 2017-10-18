@@ -6,7 +6,7 @@ Taking a page from the XWS Specification, each of the deployment cards will have
 
 |Card Name   | Canonical Name  |
 |------------|-----------------|
-| Wookie Avenger  | wookieavenger  |
+| Wookiee Avenger  | wookieeavenger  |
 | Rogue Smuggler  | roguesmuggler  |
 | Heroic Effort  |  heroiceffort |
 | Smuggler's Run  | smugglersrun  |
@@ -41,12 +41,12 @@ Taking a page from the XWS Specification, each of the deployment cards will have
 | Han Solo | hansolo |
 | Chewbacca | chewbacca |
 | Elite Alliance Ranger | eliteallianceranger |
-| Elite Wookie Warrior | elitewookiewarrior |
+| Elite Wookiee Warrior | elitewookieewarrior |
 | Elite Rebel Trooper | eliterebeltrooper |
 | Elite Echo Base Trooper | eliteechobasetrooper |
 | Elite Alliance Smuggler | elitealliancesmuggler |
 | Alliance Ranger | allianceranger |
-| Wookie Warrior | wookiewarrior |
+| Wookiee Warrior | wookieewarrior |
 | Rebel Trooper | rebeltrooper |
 | Echo Base Trooper | echobasetrooper |
 | Rebel Saboteur | rebelsaboteur |
@@ -199,7 +199,7 @@ This section covers the command cards and their canonical name that should be us
 | Force Lightning | forcelightning |
 | Adrenaline | adrenaline |
 | Roar | roar |
-| Wookie Rage | wookierage |
+| Wookiee Rage | wookieerage |
 | Debts Repaid | debtsrepaid |
 | Inspiring Speech | inspiringspeech |
 | Disable | disable |
