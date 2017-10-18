@@ -146,7 +146,7 @@ Taking a page from the XWS Specification, each of the deployment cards will have
 
 |Card Name   | Canonical Name  |
 |------------|-----------------|
-| Unshakeable   | unshakeable  |
+| Unshakable   | unshakable  |
 | Channel the Force  | channeltheforce  |
 | Motivation | motivation |
 | Trusted Ally | trustedally |
