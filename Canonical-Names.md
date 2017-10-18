@@ -150,7 +150,7 @@ Taking a page from the XWS Specification, each of the deployment cards will have
 | Channel the Force  | channeltheforce  |
 | Motivation | motivation |
 | Trusted Ally | trustedally |
-| Scavanged Weaponry | scavangedweaponry |
+| Scavenged Weaponry | scavengedweaponry |
 | Feeding Frenzy | feedingfrenzy |
 | Targeting Computer | targetingcomputer |
 | Survivalist | survivalist |
