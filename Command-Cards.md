@@ -7,13 +7,15 @@ Very basic sample data can be found at the following link: http://jsoneditoronli
 **commandCards** is the starting section within in the overall army node.  It consists of an array of one or more **card** objects.
 
 * **card** - object describing the command card and who it affects.
-  * iaspecName - the canonical name for the card
-  * type - The type of card.  This indicates who can use the card.
+  * iaspecName - the canonical name for the card - **required**.
+  * restrictions - The limitations of the card.  This indicates who can use the card.  This is an array.
     * any - any figure
     * brawler - only brawlers
     * leader - only leaders
     * force user - only force users
     * creature - creatures.
-  * name - The name of the card.
-  * cost - how many command points the card costs
+  * faction - indicates which faction, any, rebel, mercenary, imperial. **required**
+  * deployment  - iaspecname for a particular deployment card that this can be used with. i.e darthvader
+  * name - The name of the card. - **required**
+  * cost - how many command points the card costs - **required**
   * limit - the number of this particular card you can have in your deck.
