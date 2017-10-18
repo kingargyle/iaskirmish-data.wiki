@@ -16,6 +16,7 @@ Very basic sample data can be found at the following link: http://jsoneditoronli
     * creature - creatures.
   * faction - indicates which faction, any, rebel, mercenary, imperial. **required**
   * deployment  - iaspecname for a particular deployment card that this can be used with. i.e darthvader
+  * imageurl - url to the image for the card. 
   * name - The name of the card. - **required**
   * cost - how many command points the card costs - **required**
   * limit - the number of this particular card you can have in your deck.
