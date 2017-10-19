@@ -107,7 +107,7 @@ http://jsoneditoronline.org/?id=7ef325ff64f5205db68c39e15a4ac9ef
   "commandCards": [
     {
       "card": {
-        "type": "any",
+        "faction": "any",
         "iaspecName": "canonicalname",
         "name": "name",
         "cost": 3,
