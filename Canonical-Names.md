@@ -141,6 +141,7 @@ Taking a page from the XWS Specification, each of the deployment cards will have
 | Probe Droid | probedroid |
 | Imperial Officer | imperialofficer |
 | Vader's Finest | vadersfinest |
+| Driven by Hatred | drivenbyhatred |
 
 ## Neutral
 
