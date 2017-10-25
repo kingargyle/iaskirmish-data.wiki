@@ -1,5 +1,13 @@
 Taking a page from the XWS Specification, each of the deployment cards will have a canonical name that can be used across systems to identify the deployment card.  The name shall typically follow all lowercase, and be the name of the card with out spaces.
 
+Note that this list may not be current with things as they are released.   If an item is not in this list, then it defaults to the following canonical name rules.
+
+1. all lowercase
+2. no punction or spaces.
+3. if an elite generic deployment (i.e Elite Rebel Troopers) then prepend the word elite (i.e. eliterebeltroopers)
+
+So "Driven by Hatred" becomes "drivenbyhatred"
+
 # Deployment
 
 ## Rebels
